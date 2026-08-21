@@ -1,0 +1,95 @@
+.deda{
+    padding: 20px;
+}
+.h1{
+    color: hsl(14, 55%, 23%);
+}
+.box1 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.btn1{
+    width: 130px;
+    margin-left: 35px;
+    margin-top: 9px;
+    height: 28px;
+    background-color: hsl(20, 50%, 98%);
+    border-radius:12px;
+    border-width: 0.1px;
+    border-color: hsl(14, 65%, 9%);
+}
+
+.mama{
+    display: grid;
+    grid-template-columns: repeat(3,3fr);
+}
+.p1{
+    color: hsl(7, 20%, 60%);
+    font-size: 13px;
+}
+.p2{
+    color: hsl(12, 20%, 44%);
+    font-weight: bold;
+}
+span{
+    color: hsl(14, 86%, 42%);
+    font-weight: bold;
+}
+.box2 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box3 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box4 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box5 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box6 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box7 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box8 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.box9 img{
+   width: 215px;
+   height: 200px;
+   border-radius: 6px;
+   display: block;
+}
+.div1{
+    background-color: grey;
+    width: 400px;
+    height: 400px;
+}
+.extra1{
+    display: flex;
+}
